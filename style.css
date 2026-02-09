@@ -1,0 +1,163 @@
+body {
+  background-color: #d6cdba;
+  font-family: "Outfit", sans-serif;
+}
+
+header {
+  width: 100%;
+  height: 400px;
+  background-image: url("/medium_article/images/moniek-van-rosse-5lAw89g2y5s-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  align-content: center;
+}
+
+h1 {
+  color: #d4af37;;
+  text-align: center;
+  font-size: 50px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+p {
+  font-size: 20px;
+}
+
+main {
+  width: 80%;
+  margin: 50px auto;
+}
+
+img {
+  width: 200px;
+  border-radius: 5px;
+}
+
+#link-green {
+  text-decoration: none;
+  color: #2c562d;
+  font-size: 20px;
+}
+
+.card {
+    text-align: center;
+    background-color: #eee7d9;
+    padding: 10px 20px;
+    border-radius: 9px;
+    margin: 20px;
+}
+
+.text-gray {
+  color: #4f4f4d;
+}
+
+.list-align > a {
+  margin: 15px 30px 15px 0px;
+  font-size: 30px;
+  text-decoration: none;
+  color: black;
+}
+
+.list-align > a:hover {
+  color: #2c562d;
+}
+
+.list-align > a > li {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.list-align {
+  padding-left: 0px;
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 1024px) {
+  main {
+    width: 90%;
+    margin: 30px auto;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  img {
+    width: 150px;
+  }
+
+  .list-align > a {
+    font-size: 25px;
+    margin: 10px 15px 10px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    height: 300px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  img {
+    width: 120px;
+  }
+
+  .list-align > a {
+    font-size: 20px;
+    margin: 8px 10px 8px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    height: 250px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  img {
+    width: 100px;
+  }
+
+  .list-align {
+    text-align: center;
+  }
+
+  .list-align > a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
